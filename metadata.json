@@ -1,0 +1,6 @@
+{
+  "name": "Video Studio Editor",
+  "description": "A powerful batch video/image transcoder and overlay studio running entirely in-browser, supporting static images, logo watermarks, caption burned-ins, crop presets, and real-time canvas preview filtering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
